@@ -85,6 +85,10 @@ h3 { margin-bottom: .85rem; font-size: 1.65rem; }
 .button-primary { background: var(--text); color: var(--bg); box-shadow: 0 10px 30px rgba(20,20,18,.15); }
 .button-light { background: #f7f5ee; color: #171714; }
 .button-whatsapp { border-color: #2e8f55; background: #25d366; color: #102216; }
+.button-linkedin { border-color: #0a66c2; background: #0a66c2; color: #fff; }
+.contact-buttons { gap: .75rem; }
+.contact-buttons .button { gap: .55rem; padding-inline: 1.15rem; }
+.contact-buttons svg { width: 1.15rem; height: 1.15rem; fill: currentColor; flex: 0 0 auto; }
 .text-link { text-underline-offset: .35rem; text-decoration-color: var(--line); font-size: .92rem; font-weight: 750; }
 
 .hero-panel { padding: 1rem; border: 1px solid var(--line); border-radius: calc(var(--radius) * 1.25); background: var(--surface); box-shadow: var(--shadow); transform: rotate(1.5deg); }
@@ -234,8 +238,6 @@ h3 { margin-bottom: .85rem; font-size: 1.65rem; }
 .contact-card h2 { margin-bottom: 0; }
 .contact-copy { align-self: end; }
 .contact-copy > p { margin: 0 0 2rem; color: #b9b8b0; font-size: 1.05rem; }
-.social-links { display: flex; gap: 1.25rem; margin-top: 1.5rem; }
-.social-links a { color: #b9b8b0; font-size: .82rem; font-weight: 750; text-underline-offset: .3rem; }
 .light-link { color: #f7f5ee; text-decoration-color: #5f5f57; }
 .whatsapp-float { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 18; display: inline-flex; align-items: center; gap: .55rem; min-height: 3rem; padding: .65rem .9rem; border: 1px solid rgba(16,34,22,.18); border-radius: 999px; background: #25d366; color: #102216; box-shadow: 0 12px 34px rgba(12,80,36,.28); text-decoration: none; font-size: .78rem; font-weight: 850; transition: transform 180ms ease, box-shadow 180ms ease; }
 .whatsapp-float:hover { transform: translateY(-2px); box-shadow: 0 16px 38px rgba(12,80,36,.36); }
