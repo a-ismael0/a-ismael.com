@@ -3,52 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="The personal website of A. Ismael — creating thoughtful, useful digital experiences."
-    />
-    <meta name="theme-color" content="#f6f5f1" />
-    <title>A. Ismael — Personal Website</title>
+    <meta name="description" content="Ahmed Ismael is an enterprise customer success leader working across SaaS growth, AI agents, product delivery, and customer intelligence." />
+    <meta name="theme-color" content="#f5f3ec" />
+    <meta property="og:title" content="Ahmed Ismael — Customer Success & AI Product Leader" />
+    <meta property="og:description" content="Enterprise customer success, product delivery, analytics, and practical AI systems." />
+    <meta property="og:type" content="website" />
+    <title>Ahmed Ismael — Customer Success &amp; AI Product Leader</title>
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5BRJQLWX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
-
     <header class="site-header" data-header>
       <div class="container nav-wrap">
-        <a class="brand" href="#top" aria-label="A. Ismael, home">A<span>.</span>I</a>
-
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="site-nav"
-          aria-label="Open navigation"
-          data-menu-toggle
-        >
-          <span></span>
-          <span></span>
-        </button>
-
+        <a class="brand" href="#top" aria-label="Ahmed Ismael, home">Ahmed<span>.</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation" data-menu-toggle><span></span><span></span></button>
         <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-nav>
-          <a href="#about">About</a>
-          <a href="#focus">Focus</a>
-          <a href="#contact">Contact</a>
+          <a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
           <button class="theme-toggle" type="button" aria-label="Switch color theme" data-theme-toggle>
-            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="12" cy="12" r="3.5"></circle>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path>
-            </svg>
-            <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"></path>
-            </svg>
+            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"></path></svg>
           </button>
         </nav>
       </div>
@@ -56,98 +36,85 @@
 
     <main id="main-content">
       <section class="hero" id="top">
-        <div class="container hero-grid">
+        <div class="container hero-layout">
           <div class="hero-copy" data-reveal>
-            <p class="eyebrow"><span></span> Hello, I’m A. Ismael</p>
-            <h1>I turn ideas into <em>clear, useful</em> digital experiences.</h1>
-            <p class="hero-intro">
-              This is my corner of the internet — a place for the things I’m building,
-              learning, and thinking about.
-            </p>
-            <div class="hero-actions">
-              <a class="button button-primary" href="#contact">Get in touch</a>
-              <a class="text-link" href="#about">A little about me</a>
-            </div>
+            <p class="eyebrow"><span></span> Dubai, UAE · Enterprise SaaS</p>
+            <h1>Customer success, built like a <em>product.</em></h1>
+            <p class="hero-intro">I’m Ahmed Ismael — a customer success leader connecting commercial strategy, product delivery, data, and practical AI to help enterprise customers grow.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#work">See my work</a><a class="text-link" href="https://www.linkedin.com/in/ismaelahmed" target="_blank" rel="noreferrer">LinkedIn profile</a></div>
           </div>
-
-          <div class="hero-art" aria-hidden="true" data-reveal>
-            <div class="orb orb-one"></div>
-            <div class="orb orb-two"></div>
-            <div class="monogram">AI</div>
-            <p>Curious by nature.<br />Intentional by design.</p>
+          <div class="hero-panel" data-reveal>
+            <div class="hero-panel-top"><p>Portfolio snapshot</p><span>2026</span></div>
+            <div class="metric metric-main"><strong>$5.5M+</strong><span>Enterprise ARR portfolio</span></div>
+            <div class="metric-pair"><div class="metric"><strong>97%</strong><span>Gross retention</span></div><div class="metric"><strong>118%</strong><span>Net retention</span></div></div>
+            <div class="signal-row"><span>Customer success</span><span>AI agents</span><span>Product delivery</span></div>
           </div>
         </div>
       </section>
+
+      <section class="ticker" aria-label="Core disciplines"><div class="ticker-track"><span>Enterprise customer success</span><i></i><span>AI-powered workflows</span><i></i><span>Product strategy</span><i></i><span>MarTech analytics</span><i></i><span>Commercial growth</span><i></i><span>Enterprise customer success</span><i></i><span>AI-powered workflows</span><i></i><span>Product strategy</span><i></i></div></section>
 
       <section class="about section" id="about">
         <div class="container about-grid">
-          <div data-reveal>
-            <p class="section-label">About</p>
-            <h2>Good work starts with asking better questions.</h2>
-          </div>
+          <div data-reveal><p class="section-label">Profile</p><h2>I turn complex customer signals into clear action.</h2></div>
           <div class="about-copy" data-reveal>
-            <p>
-              I’m interested in the space where thoughtful design, useful technology,
-              and real human needs meet. I like taking something complicated and making
-              it feel simple, focused, and natural to use.
-            </p>
-            <p>
-              Away from the screen, I’m usually following a new curiosity, refining an
-              old idea, or enjoying the quiet moments between projects.
-            </p>
+            <p class="lead">For more than a decade, I’ve owned strategic SaaS and MarTech relationships across MENA and international markets — from onboarding and adoption to renewal, recovery, and expansion.</p>
+            <p>My edge is the combination: executive stakeholder management and commercial judgment, backed by hands-on product work, workflow automation, analytics, APIs, and AI-agent configuration. I’m at my best when the problem crosses traditional team boundaries.</p>
+            <div class="expertise-list" aria-label="Areas of expertise"><span>Executive relationships</span><span>Renewals &amp; expansion</span><span>AI agent design</span><span>Product roadmaps</span><span>APIs &amp; integrations</span><span>SQL &amp; BI</span></div>
           </div>
         </div>
       </section>
 
-      <section class="focus section" id="focus">
+      <section class="work section" id="work">
         <div class="container">
-          <div class="section-heading" data-reveal>
-            <p class="section-label">What I value</p>
-            <h2>A simple approach to meaningful work.</h2>
-          </div>
-
-          <div class="values-grid">
-            <article class="value-card" data-reveal>
-              <span class="value-mark">01</span>
-              <h3>Clarity</h3>
-              <p>Make the essential obvious. Remove friction, noise, and anything that gets in the way.</p>
-            </article>
-            <article class="value-card" data-reveal>
-              <span class="value-mark">02</span>
-              <h3>Craft</h3>
-              <p>Care about the details. Small, considered choices are what make an experience feel right.</p>
-            </article>
-            <article class="value-card" data-reveal>
-              <span class="value-mark">03</span>
-              <h3>Curiosity</h3>
-              <p>Stay open, keep learning, and let good questions lead to better, less obvious answers.</p>
-            </article>
+          <div class="section-heading" data-reveal><div><p class="section-label">Featured project</p><h2>CS Workbench</h2></div><p class="section-summary">A local-first customer intelligence workspace that brings fragmented account evidence into one operational view.</p></div>
+          <article class="case-study" data-reveal>
+            <div class="case-copy">
+              <div class="case-kicker"><img src="assets/cs-workbench-mark.svg" alt="" /><span>Personal product · In development</span></div>
+              <h3>From scattered signals to a grounded customer story.</h3>
+              <p>CS Workbench unifies account metrics, email threads, meeting notes, calendar activity, and adoption data. Its local AI layer helps a CSM understand risk, prepare reviews, map stakeholders, and draft tailored outreach — with evidence shown and a human kept in control.</p>
+              <ul class="feature-list"><li><span>01</span> Account health, adoption, churn, and portfolio intelligence</li><li><span>02</span> Grounded CS AI across Gmail, meetings, calendar, and account data</li><li><span>03</span> Persona mapping, playbooks, outreach, and human-verified drafting</li></ul>
+              <div class="case-meta"><span>Python</span><span>PostgreSQL</span><span>Ollama</span><span>JavaScript</span></div>
+            </div>
+            <div class="product-frame" aria-label="Illustration of the CS Workbench interface">
+              <div class="product-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>CS Workbench / Account Intelligence</span><b>AI online</b></div>
+              <div class="product-body">
+                <aside class="product-sidebar"><div class="product-logo"><img src="assets/cs-workbench-mark.svg" alt="" /><span>CSW</span></div><p>Workspace</p><span class="active">Overview</span><span>Action Center</span><p>Intelligence</p><span>Accounts 360</span><span>Churn Detector</span><span>CS AI</span></aside>
+                <div class="product-main">
+                  <div class="product-title"><div><small>Portfolio command center</small><strong>Customer intelligence</strong></div><button type="button" tabindex="-1">Run analysis</button></div>
+                  <div class="product-stats"><div><small>Portfolio health</small><strong>84</strong><em>Healthy</em></div><div><small>Adoption</small><strong>76%</strong><em>+8.4%</em></div><div><small>At risk</small><strong>06</strong><em class="risk">Review</em></div></div>
+                  <div class="product-grid"><div class="chart-card"><div class="chart-title"><span>Adoption movement</span><small>90 days</small></div><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="ai-card"><span>CS AI brief</span><p>3 accounts need a value review this week.</p><small>Evidence from 18 customer signals</small></div></div>
+                </div>
+              </div>
+            </div>
+          </article>
+          <div class="earlier-work" data-reveal>
+            <p class="section-label">Earlier builds</p>
+            <div class="project-grid">
+              <article><span>Product / SaaS</span><h3>B2B Marketplace</h3><p>Led the Narratiive marketplace from wireframes to MVP, reaching 40% adoption and 95%+ client satisfaction.</p></article>
+              <article><span>Full-stack / Operations</span><h3>Quality Management System</h3><p>Built an ASP.NET and SQL workflow platform for Aramex that replaced spreadsheet processes and improved QA efficiency.</p></article>
+              <article><span>Data / Automation</span><h3>Performance Intelligence</h3><p>Redesigned collection across 850+ websites and automated SQL and Metabase reporting, cutting manual work by 50%.</p></article>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="contact section" id="contact">
-        <div class="container contact-card" data-reveal>
-          <p class="section-label">Say hello</p>
-          <h2>Have an idea worth talking about?</h2>
-          <p>I’m always open to an interesting conversation, a thoughtful idea, or a new connection.</p>
-          <a
-            class="button button-light"
-            href="https://github.com/a-ismael0"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Find me on GitHub
-          </a>
+      <section class="experience section" id="experience">
+        <div class="container">
+          <div class="section-heading" data-reveal><div><p class="section-label">Experience</p><h2>Built across the full customer journey.</h2></div><p class="section-summary">Customer success, product management, analytics, and technical delivery — connected by measurable outcomes.</p></div>
+          <div class="timeline">
+            <article class="role" data-reveal><div class="role-date">2025 — now</div><div class="role-title"><h3>Customer Success Manager</h3><p>Omni Factors · monday.com Gold Partner</p></div><div class="role-copy"><p>Own a $5.5M+ enterprise portfolio across MENA and international accounts, contributing to 118% NRR and $1.2M in expansion.</p><span>AI agents · Commercial growth · Enterprise operations</span></div></article>
+            <article class="role" data-reveal><div class="role-date">2022 — 2025</div><div class="role-title"><h3>Customer Success Manager</h3><p>Quintype Technologies</p></div><div class="role-copy"><p>Managed approximately $4M ARR across 25 digital publishing and enterprise accounts, lifting adoption and protecting at-risk revenue.</p><span>SaaS adoption · QBRs · Product collaboration</span></div></article>
+            <article class="role" data-reveal><div class="role-date">2015 — 2022</div><div class="role-title"><h3>Product Manager &amp; CX Architect</h3><p>Narratiive · Effective Measure</p></div><div class="role-copy"><p>Led enterprise relationships, digital intelligence programs, and product delivery across the MENA media ecosystem.</p><span>MarTech · Product strategy · Data storytelling</span></div></article>
+            <article class="role" data-reveal><div class="role-date">2009 — 2015</div><div class="role-title"><h3>Technical CX Team Lead</h3><p>Aramex</p></div><div class="role-copy"><p>Led a 30-person cross-functional support and operations team with 96% SLA compliance and a 30% reduction in escalations.</p><span>Team leadership · CX operations · Integrations</span></div></article>
+            <article class="role" data-reveal><div class="role-date">2006 — 2009</div><div class="role-title"><h3>Full-Stack Developer &amp; Technical Lead</h3><p>Advanced Technology</p></div><div class="role-copy"><p>Built enterprise web applications and integrations — the technical foundation behind my product and customer work today.</p><span>C# · ASP.NET · SQL · Technical delivery</span></div></article>
+          </div>
         </div>
       </section>
+
+      <section class="proof section"><div class="container proof-grid" data-reveal><div><strong>$750K</strong><span>At-risk ARR recovered</span></div><div><strong>95%</strong><span>Adoption in 15 days</span></div><div><strong>25–40%</strong><span>Faster AI-assisted tasks</span></div><div><strong>200+</strong><span>Roadmap stories prioritized</span></div></div></section>
+      <section class="contact section" id="contact"><div class="container contact-card" data-reveal><div><p class="section-label">Let’s connect</p><h2>Working on a hard customer or product problem?</h2></div><div class="contact-copy"><p>I’m open to conversations around enterprise customer success, AI-enabled operations, product strategy, and customer intelligence.</p><div class="contact-actions"><a class="button button-light" href="mailto:a.ismael@hotmail.co.uk">Email me</a><a class="text-link light-link" href="https://www.linkedin.com/in/ismaelahmed" target="_blank" rel="noreferrer">Connect on LinkedIn</a></div></div></div></section>
     </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>© <span data-year></span> A. Ismael</p>
-        <p>Designed with intention. Built with HTML, CSS &amp; JavaScript.</p>
-      </div>
-    </footer>
+    <footer class="site-footer"><div class="container footer-inner"><p>© <span data-year></span> Ahmed Ismael</p><p>Customer success · Product · AI</p><a href="#top">Back to top</a></div></footer>
   </body>
 </html>

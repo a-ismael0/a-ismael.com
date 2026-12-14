@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CS Workbench">
+  <defs>
+    <linearGradient id="top" x1="12" y1="8" x2="52" y2="31" gradientUnits="userSpaceOnUse"><stop stop-color="#e3d7ff"/><stop offset="1" stop-color="#a67bf0"/></linearGradient>
+    <linearGradient id="mid" x1="12" y1="25" x2="52" y2="45" gradientUnits="userSpaceOnUse"><stop stop-color="#b997f5"/><stop offset="1" stop-color="#8356da"/></linearGradient>
+  </defs>
+  <path d="m10 17 22-10 22 10-22 10-22-10Z" fill="url(#top)" stroke="#e7ddff" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="m10 25 22 10 22-10v8L32 43 10 33v-8Z" fill="url(#mid)" stroke="#d9c9ff" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="m10 37 22 10 22-10v8L32 57 10 45v-8Z" fill="#7043c5" stroke="#cbb6fb" stroke-width="1.4" stroke-linejoin="round"/>
+</svg>
