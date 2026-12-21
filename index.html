@@ -31,7 +31,7 @@
         <a class="brand" href="#top" aria-label="Ahmed Ismael, home">Ahmed<span>.</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation" data-menu-toggle><span></span><span></span></button>
         <nav class="site-nav" id="site-nav" aria-label="Primary navigation" data-nav>
-          <a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+          <a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#enablement">Enablement</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
           <button class="theme-toggle" type="button" aria-label="Switch color theme" data-theme-toggle>
             <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
             <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"></path></svg>
@@ -98,6 +98,16 @@
               <p>CS Workbench unifies account metrics, email threads, meeting notes, calendar activity, and adoption data. Its local AI layer helps a CSM understand risk, prepare reviews, map stakeholders, and draft tailored outreach, with evidence shown and a human kept in control.</p>
               <ul class="feature-list"><li><span>01</span> Account health, adoption, churn, and portfolio intelligence</li><li><span>02</span> Grounded CS AI across Gmail, meetings, calendar, and account data</li><li><span>03</span> Persona mapping, playbooks, outreach, and human-verified drafting</li></ul>
               <div class="case-meta"><span>Python</span><span>PostgreSQL</span><span>Ollama</span><span>JavaScript</span></div>
+              <details class="ai-architecture">
+                <summary>How the local AI works</summary>
+                <p>CS Workbench routes tasks to local models for conversation, data analysis, and reasoning. A bounded fallback handles complex or timed-out conversational answers. Outputs remain subject to evidence checks and human review.</p>
+                <ul>
+                  <li><strong>Conversation · gemma3:4b</strong><span>CSM questions, summaries, tone, meeting preparation, and email drafts.</span></li>
+                  <li><strong>Data · qwen2.5-coder:3b</strong><span>PostgreSQL and Pandas routing, schema reasoning, filtering, and chart planning.</span></li>
+                  <li><strong>Reasoning · deepseek-r1:1.5b</strong><span>Additional review for risk interpretation, strategy planning, validation, and query auditing.</span></li>
+                  <li><strong>Fallback · qwen2.5-coder:3b</strong><span>Bounded handling when a conversational task is complex or times out.</span></li>
+                </ul>
+              </details>
             </div>
             <section class="workbench-gallery" aria-label="CS Workbench screenshots" aria-roledescription="carousel">
               <button class="gallery-expand" type="button" aria-label="Enlarge portfolio overview screenshot" data-gallery-expand>
@@ -159,13 +169,13 @@
               <li><strong>CRM Expert for Implementer Partners</strong><span>monday.com</span></li>
               <li><strong>Atlassian Agile Project Management Professional Certificate</strong><span>Atlassian</span></li>
               <li><strong>Data-Driven Planning</strong><span>The Trade Desk Edge Academy</span></li>
-              <li><strong>Career Essentials in Cybersecurity</strong><span>Microsoft &amp; LinkedIn</span></li>
+              <li><strong>AI Leadership</strong><span>OpenAI</span></li>
             </ul>
           </div>
           <details class="all-credentials">
-            <summary>View all 39 credentials</summary>
+            <summary>View all 40 credentials</summary>
           <div class="certification-groups">
-            <details open><summary><span>AI &amp; automation</span><b>5 credentials</b></summary><ul><li>AI Transformation Package | monday.com</li><li>monday AI Pathway Level II: AI Agents | monday.com</li><li>One Million Prompters | Dubai Future Foundation</li><li>AI for Managers | Microsoft &amp; LinkedIn</li><li>Improving Insights with OpenAI’s Advanced Data Analysis | LinkedIn</li></ul></details>
+            <details open><summary><span>AI &amp; automation</span><b>6 credentials</b></summary><ul><li>AI Leadership | OpenAI</li><li>AI Transformation Package | monday.com</li><li>monday AI Pathway Level II: AI Agents | monday.com</li><li>One Million Prompters | Dubai Future Foundation</li><li>AI for Managers | Microsoft &amp; LinkedIn</li><li>Improving Insights with OpenAI’s Advanced Data Analysis | LinkedIn</li></ul></details>
             <details><summary><span>Customer success, consulting &amp; service</span><b>11 credentials</b></summary><ul><li>Customer Success Manager Certification Pathway | monday.com</li><li>Customer Success Manager Certification | monday.com</li><li>Customer Success Badge | monday.com</li><li>Customer Success Foundations Professional Certificate | ChurnZero</li><li>Building Rapport with Customers | LinkedIn</li><li>Developing a Service Mindset | LinkedIn</li><li>Consulting Foundations: Client Management and Relationships | LinkedIn</li><li>Customer Experience: Journey Mapping | LinkedIn</li><li>Customer Relationship | Aramex</li><li>Emotional Intelligence | Aramex</li><li>Excellence in Customer Service | Aramex</li></ul></details>
             <details><summary><span>Platform, CRM &amp; workflow delivery</span><b>5 credentials</b></summary><ul><li>Partner Admin Badge | monday.com</li><li>Advanced Workflow Badge | monday.com</li><li>CRM Expert for Implementer Partners | monday.com</li><li>Work Management Badge | monday.com</li><li>Project Management with monday.com | LinkedIn</li></ul></details>
             <details><summary><span>Project delivery &amp; cybersecurity</span><b>7 credentials</b></summary><ul><li>Atlassian Agile Project Management Professional Certificate | Atlassian</li><li>Agile Foundations | LinkedIn</li><li>IBM Agile and Scrum Fundamentals | IBM</li><li>Career Essentials in Cybersecurity | Microsoft &amp; LinkedIn</li><li>Cybersecurity Foundations | LinkedIn</li><li>Cybersecurity Awareness: Cybersecurity Terminology | LinkedIn</li><li>The Cybersecurity Threat Landscape | LinkedIn</li></ul></details>
