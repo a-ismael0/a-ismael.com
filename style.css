@@ -228,6 +228,13 @@ h3 { margin-bottom: .85rem; font-size: 1.65rem; }
 .language-row { display: flex; flex-wrap: wrap; gap: .55rem; padding-top: .75rem; }
 .language-row span { padding: .5rem .75rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: .78rem; font-weight: 750; }
 .certification-groups { border-top: 1px solid var(--line); }
+.featured-credentials > p { color: var(--muted); }
+.featured-credentials ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1.5rem; margin: 2rem 0; padding: 0; list-style: none; }
+.featured-credentials li { padding-top: 1rem; border-top: 1px solid var(--line); }
+.featured-credentials strong { display: block; font-size: 1rem; line-height: 1.5; }
+.featured-credentials li span { display: block; margin-top: .4rem; color: var(--muted); font-size: .875rem; }
+.all-credentials > summary { width: fit-content; padding: .9rem 1.2rem; border: 1px solid var(--line); border-radius: .75rem; cursor: pointer; font-weight: 750; }
+.all-credentials[open] > summary { margin-bottom: 1.5rem; }
 .certification-groups details { border-bottom: 1px solid var(--line); }
 .certification-groups summary { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1rem; padding: 1.3rem 0; cursor: pointer; list-style: none; }
 .certification-groups summary::-webkit-details-marker { display: none; }
