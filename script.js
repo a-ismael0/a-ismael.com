@@ -1,4 +1,48 @@
 const root = document.documentElement;
+const gallery = document.querySelector('.workbench-gallery');
+if (gallery) {
+  const slides = [
+    { src: 'assets/workbench-overview.jpg', title: 'Portfolio overview', alt: 'CS Workbench dashboard with account health metrics, adoption history, and risk charts.' },
+    { src: 'assets/workbench-ai-comparison.png', title: 'AI account comparison', alt: 'CS AI response comparing two accounts, with a metrics table and ARR and activity charts. Account details are obscured.' },
+    { src: 'assets/workbench-ai-adoption.png', title: 'AI adoption analysis', alt: 'CS AI response with an adoption analysis table, ARR exposure chart, and health forecast chart. Account details are obscured.' },
+    { src: 'assets/workbench-activity.png', title: 'Relationship activity', alt: 'CS Workbench relationship activity timeline and email and meeting engagement charts.' }
+  ];
+  let current = 0;
+  const preview = gallery.querySelector('[data-gallery-image]');
+  const expand = gallery.querySelector('[data-gallery-expand]');
+  const dialog = document.querySelector('[data-gallery-dialog]');
+  function showSlide(index) {
+    current = (index + slides.length) % slides.length;
+    const slide = slides[current];
+    preview.src = slide.src;
+    preview.alt = slide.alt;
+    expand.setAttribute('aria-label', `Enlarge ${slide.title.toLowerCase()} screenshot`);
+    gallery.querySelector('[data-gallery-caption]').textContent = `${current + 1} / ${slides.length} · ${slide.title}`;
+    gallery.querySelectorAll('[data-gallery-slide]').forEach((button, index) => button.setAttribute('aria-current', String(index === current)));
+  }
+  gallery.querySelector('[data-gallery-prev]').addEventListener('click', () => showSlide(current - 1));
+  gallery.querySelector('[data-gallery-next]').addEventListener('click', () => showSlide(current + 1));
+  gallery.querySelectorAll('[data-gallery-slide]').forEach(button => button.addEventListener('click', () => showSlide(Number(button.dataset.gallerySlide))));
+  gallery.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      showSlide(current + (event.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+  expand.addEventListener('click', () => {
+    const image = dialog.querySelector('[data-gallery-large]');
+    image.src = slides[current].src;
+    image.alt = slides[current].alt;
+    dialog.querySelector('[data-gallery-large-caption]').textContent = slides[current].title;
+    dialog.showModal();
+    document.body.classList.add('gallery-open');
+  });
+  dialog.querySelector('[data-gallery-close]').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => {
+    document.body.classList.remove('gallery-open');
+    expand.focus();
+  });
+}
 const themeToggle = document.querySelector("[data-theme-toggle]");
 const menuToggle = document.querySelector("[data-menu-toggle]");
 const navigation = document.querySelector("[data-nav]");

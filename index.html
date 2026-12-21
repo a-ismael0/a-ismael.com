@@ -11,7 +11,7 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <title>Ahmed Ismael | Customer, Product &amp; Technology Leader</title>
     <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
+    <script src="script.js?v=gallery-1" defer></script>
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5BRJQLWX"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -99,17 +99,15 @@
               <ul class="feature-list"><li><span>01</span> Account health, adoption, churn, and portfolio intelligence</li><li><span>02</span> Grounded CS AI across Gmail, meetings, calendar, and account data</li><li><span>03</span> Persona mapping, playbooks, outreach, and human-verified drafting</li></ul>
               <div class="case-meta"><span>Python</span><span>PostgreSQL</span><span>Ollama</span><span>JavaScript</span></div>
             </div>
-            <div class="product-frame" aria-label="Illustration of the CS Workbench interface">
-              <div class="product-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>CS Workbench / Account Intelligence</span><b>AI online</b></div>
-              <div class="product-body">
-                <aside class="product-sidebar"><div class="product-logo"><img src="assets/cs-workbench-mark.svg" alt="" /><span>CSW</span></div><p>Workspace</p><span class="active">Overview</span><span>Action Center</span><p>Intelligence</p><span>Accounts 360</span><span>Churn Detector</span><span>CS AI</span></aside>
-                <div class="product-main">
-                  <div class="product-title"><div><small>Portfolio command center</small><strong>Customer intelligence</strong></div><button type="button" tabindex="-1">Run analysis</button></div>
-                  <div class="product-stats"><div><small>Portfolio health</small><strong>84</strong><em>Healthy</em></div><div><small>Adoption</small><strong>76%</strong><em>+8.4%</em></div><div><small>At risk</small><strong>06</strong><em class="risk">Review</em></div></div>
-                  <div class="product-grid"><div class="chart-card"><div class="chart-title"><span>Adoption movement</span><small>90 days</small></div><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="ai-card"><span>CS AI brief</span><p>3 accounts need a value review this week.</p><small>Evidence from 18 customer signals</small></div></div>
-                </div>
-              </div>
-            </div>
+            <section class="workbench-gallery" aria-label="CS Workbench screenshots" aria-roledescription="carousel">
+              <button class="gallery-expand" type="button" aria-label="Enlarge portfolio overview screenshot" data-gallery-expand>
+                <img data-gallery-image src="assets/workbench-overview.jpg" alt="CS Workbench dashboard with account health metrics, adoption history, and risk charts." width="1515" height="1040" loading="lazy" />
+                <span>View larger</span>
+              </button>
+              <div class="gallery-controls"><button type="button" data-gallery-prev aria-label="Previous screenshot">Previous</button><p data-gallery-caption aria-live="polite">1 / 4 · Portfolio overview</p><button type="button" data-gallery-next aria-label="Next screenshot">Next</button></div>
+              <div class="gallery-dots" aria-label="Choose a screenshot"><button type="button" data-gallery-slide="0" aria-label="Portfolio overview" aria-current="true"></button><button type="button" data-gallery-slide="1" aria-label="AI account comparison" aria-current="false"></button><button type="button" data-gallery-slide="2" aria-label="AI adoption analysis" aria-current="false"></button><button type="button" data-gallery-slide="3" aria-label="Relationship activity" aria-current="false"></button></div>
+              <p class="gallery-note">Actual application screenshots. Identifying details obscured.</p>
+            </section>
           </article>
           <div class="earlier-work" data-reveal>
             <p class="section-label">Earlier builds</p>
@@ -179,6 +177,7 @@
 
       <section class="contact section" id="contact"><div class="container contact-card" data-reveal><div><p class="section-label">Let’s connect</p><h2>Working on a hard customer, product, or technology problem?</h2></div><div class="contact-copy"><p>I’m open to opportunities and collaborations where customer insight, commercial judgment, product thinking, and technical delivery need to work together.</p><div class="contact-actions contact-buttons"><a class="button button-light" href="mailto:a.ismael@hotmail.co.uk"><svg class="icon-email" aria-hidden="true"><use href="#icon-email"></use></svg><span>Email</span></a><a class="button button-whatsapp" href="https://wa.me/971566649942" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg><span>WhatsApp</span></a><a class="button button-linkedin" href="https://www.linkedin.com/in/ismaelahmed" target="_blank" rel="noreferrer"><svg aria-hidden="true"><use href="#icon-linkedin"></use></svg><span>LinkedIn</span></a></div></div></div></section>
     </main>
+    <dialog class="gallery-dialog" aria-label="Expanded CS Workbench screenshot" data-gallery-dialog><button type="button" class="gallery-close" data-gallery-close>Close</button><img data-gallery-large alt="" /><p data-gallery-large-caption></p></dialog>
     <a class="whatsapp-float" href="https://wa.me/971566649942" target="_blank" rel="noreferrer" aria-label="Message Ahmed on WhatsApp"><svg aria-hidden="true"><use href="#icon-whatsapp"></use></svg><span>WhatsApp</span></a>
     <footer class="site-footer"><div class="container footer-inner"><p>© <span data-year></span> Ahmed Ismael</p><p>Customer success · Product · AI</p><a href="#top">Back to top</a></div></footer>
   </body>
