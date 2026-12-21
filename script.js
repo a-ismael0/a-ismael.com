@@ -3,6 +3,7 @@ const gallery = document.querySelector('.workbench-gallery');
 if (gallery) {
   const slides = [
     { src: 'assets/workbench-overview.jpg', title: 'Portfolio overview', alt: 'CS Workbench dashboard with account health metrics, adoption history, and risk charts.' },
+    { src: 'assets/workbench-persona.png', title: 'Persona mapping', alt: 'CS Workbench privacy-on persona profile with evidence-backed role signals and relationship context. Identifying details are obscured.' },
     { src: 'assets/workbench-ai-comparison.png', title: 'AI account comparison', alt: 'CS AI response comparing two accounts, with a metrics table and ARR and activity charts. Account details are obscured.' },
     { src: 'assets/workbench-ai-adoption.png', title: 'AI adoption analysis', alt: 'CS AI response with an adoption analysis table, ARR exposure chart, and health forecast chart. Account details are obscured.' },
     { src: 'assets/workbench-activity.png', title: 'Relationship activity', alt: 'CS Workbench relationship activity timeline and email and meeting engagement charts.' }
